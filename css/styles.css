@@ -1,0 +1,194 @@
+/* le fond de la page */
+
+/* 1eme version barre tout en haut de la page */
+
+header.header{
+    font-size: xx-large;
+    width: auto;
+    align-items: center;
+    background:black;
+    padding: 1rem;
+    border-radius: 20px;
+}
+
+.actif {
+    font-weight: bold;
+    text-decoration: underline;
+    color: red;
+}
+
+/* dexieme version du barre tout en haut 
+
+header.header {
+    margin: 0;
+    padding: 0;
+    background: ;
+} */
+
+
+
+
+/* menu de navigation */
+/*
+nav.navigation {
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    background-color: crimson;
+    width: 700px;
+    margin-left: 500px;
+}
+nav.navigation li {
+    color:orange;
+} 
+/*page accueil */
+/* image de profil et les text a cote */
+/*premier version d'acceuil */
+img {
+    display: flex;
+    width: 500px;
+    margin-left: 150px;
+    margin-top: 100px;
+    height: auto;
+    
+}
+
+h1.text_profil{
+    margin-left: 290px;
+    margin-top: -50px;
+}
+
+h1.text_presentation{
+    display: auto;
+    margin-left: 700px;
+    margin-right: 400px;
+    margin-top: -490px;
+    text-align: left;
+
+}
+
+/* text souligne */
+
+/* dexuieme version de barre de navigation */
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    display: block;
+}
+
+nav.navigation li :hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* 3eme page  "lien" */
+
+h1.retour {
+    font-size: 12px;
+}
+
+/*page lien image */
+
+
+/* 1e essai 
+section.logo_lien {
+    max-height: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: left;
+    margin-top: 10px;
+}
+*/
+
+
+/* 2e essai 
+
+section.logo_lien {
+    margin-top: 50px;
+    display: f;
+    
+} */
+
+
+section.logo_lien1 img{
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+    margin: 10px;
+    margin-left: 150px;
+    margin-top: 70px;
+    display:inline-block;
+}
+
+
+section.logo_lien2 img{
+    width: 300px;
+    height: 200px;
+    object-fit: contain;
+    margin: 10px;
+    margin-left: 150px;
+    margin-top: 200px;
+    display:inline-block;
+}
+
+
+/* page 3 projets_architecture */
+ 
+div.mid_page img {
+    width: 90%;
+    height: auto;
+    margin-right: 0;
+    margin-left: 4%;
+    object-fit: contain;
+    margin-top: 1%;
+    display: flex;
+}
+
+/* page projets */
+main.mid_page2 img {
+    width: 23%;
+    height: auto;
+    margin-right: 0;
+    margin-top: 7%;
+    display: inline;
+    justify-content: space-between; 
+} 
+
+/* bas de tout les page */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100%;
+    margin: 0;
+}
+
+
+main {
+    flex: 1;
+    min-height: 100vh; 
+}
+
+
+footer {
+    text-align: center;
+    padding: 16px;
+    background-color: #f5f5f5; 
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* dernier touche: 2026-10-26 */
